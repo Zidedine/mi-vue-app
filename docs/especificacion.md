@@ -50,6 +50,9 @@ Un usuario contiene exactamente `dni`, `nombre`, `apellido1` y `apellido2`.
 - Fallos de almacenamiento nunca aparentan un guardado correcto.
 - Uso mediante teclado; formulario etiquetado, foco al abrir y avisos accesibles.
 - Interfaz adaptable a movil.
+- Acentos violetas en botones principales, marca, insignia local, encabezados,
+  avisos de exito e icono de lista vacia. Errores y borrado mantienen el rojo.
+  Contraste de texto en estos acentos de al menos 4.5:1.
 - Pruebas automatizadas de reglas y persistencia; comprobacion de los flujos UI.
 
 ## Fuera de alcance

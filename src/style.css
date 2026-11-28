@@ -22,8 +22,8 @@ button {
 button:hover:not(:disabled) { background: #edf2f7; }
 button:disabled { opacity: .5; cursor: not-allowed; }
 :focus-visible { outline: 3px solid #2563eb; outline-offset: 3px; }
-.primary { background: #176353; color: #fff; border-color: #176353; }
-.primary:hover:not(:disabled) { background: #114b40; }
+.primary { background: #6d28d9; color: #fff; border-color: #6d28d9; }
+.primary:hover:not(:disabled) { background: #5b21b6; }
 .danger { color: #b42332; }
 .topbar {
   background: #fff;
@@ -35,17 +35,17 @@ button:disabled { opacity: .5; cursor: not-allowed; }
   gap: 16px;
 }
 .brand { display: flex; align-items: center; gap: 10px; font-size: 19px; font-weight: 700; }
-.brand-mark { background: #176353; color: #fff; border-radius: 9px; padding: 5px 10px; }
-.local-badge { color: #176353; background: #edf8f2; padding: 6px 10px; border-radius: 20px; font-size: 12px; }
+.brand-mark { background: #6d28d9; color: #fff; border-radius: 9px; padding: 5px 10px; }
+.local-badge { color: #6d28d9; background: #f3e8ff; padding: 6px 10px; border-radius: 20px; font-size: 12px; }
 main { max-width: 1328px; margin: 0 auto; padding: 48px 24px 24px; }
 .page-heading { display: flex; justify-content: space-between; align-items: center; gap: 20px; }
-.eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 1.8px; color: #176353; margin: 0 0 10px; }
+.eyebrow { font-size: 11px; font-weight: 700; letter-spacing: 1.8px; color: #6d28d9; margin: 0 0 10px; }
 h1 { margin: 0 0 12px; font-size: 38px; letter-spacing: -1.2px; }
 h2 { margin: 0; font-size: 18px; }
 h3 { font-size: 18px; margin: 14px 0 8px; }
 .muted, .empty p { color: #5c6b7d; line-height: 1.6; font-size: 14px; }
 .muted { margin: 0; }
-.status { color: #176353; min-height: 22px; font-size: 14px; margin: 16px 0 12px; }
+.status { color: #6d28d9; min-height: 22px; font-size: 14px; margin: 16px 0 12px; }
 .workspace { display: grid; gap: 24px; align-items: start; }
 .workspace.with-panel { grid-template-columns: minmax(0, 1fr) 340px; }
 .card, .panel { background: #fff; border: 1px solid #dfe5ed; border-radius: 12px; box-shadow: 0 3px 12px #1b2b3f04; overflow: hidden; }
@@ -64,7 +64,7 @@ tbody tr:hover { background: #fbfcfe; }
 .row-actions button { padding: 7px 9px; font-size: 12px; }
 .card-footer { border-top: 1px solid #e7edf3; padding: 16px 24px; font-size: 12px; color: #5c6b7d; }
 .empty { padding: 54px 24px 64px; text-align: center; border-top: 1px solid #e7edf3; }
-.empty-icon { display: inline-block; background: #edf8f2; color: #176353; font-size: 24px; border-radius: 16px; padding: 12px 20px; }
+.empty-icon { display: inline-block; background: #f3e8ff; color: #6d28d9; font-size: 24px; border-radius: 16px; padding: 12px 20px; }
 .field { margin-top: 20px; }
 label { display: block; font-size: 13px; font-weight: 600; margin-bottom: 7px; }
 input { width: 100%; min-width: 0; padding: 11px 12px; border: 1px solid #bcc9d8; border-radius: 7px; color: #1b2b3f; background: #fff; }

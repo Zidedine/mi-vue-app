@@ -7,7 +7,8 @@
 5. Comparar el valor almacenado con el ultimo leido antes de cada escritura.
 6. Construir lista, formulario y detalle en componentes Vue, sin router ni Pinia:
    una sola pantalla no los necesita.
-7. Usar CSS propio, controles nativos y confirmacion de borrado.
+7. Usar CSS propio, acentos violetas con contraste de texto minimo 4.5:1,
+   controles nativos y confirmacion de borrado.
 8. Probar reglas/persistencia con Vitest y flujos de pantalla en navegador.
 9. Ejecutar type-check y build de produccion.
 
